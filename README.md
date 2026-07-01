@@ -1,0 +1,1 @@
+[bilibili langchain1.2 video](https://www.bilibili.com/video/BV1rv7A6oEeP/?spm_id_from=333.1387.homepage.video_card.click&vd_source=b31d38552eacb5ea84826941454a8748) tutorial
